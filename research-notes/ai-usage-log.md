@@ -54,4 +54,10 @@ Add new entries to the bottom of your section only — this helps prevent merge 
 
 ## Summer's Entries
 
-
+#### Entry #1 — Summer, December 7, 2026
+- **AI tool:** Claude (Opus 5.5) on claude.ai, connected to our GitHub repository
+- **What I asked:** Create a markdown checklist of what we have done and what is left, based only on existing data and the project rubric. Assign names only to completed tasks, put the file on a separate branch, and open a pull request for human approval. (Full prompt: `prompt-log.md`, Summer's Prompt #1.)
+- **What the AI answered:** It read the repository files, commit history, Issues, Pull Requests, and the rubric, then wrote `PROJECT-STATUS.md`. It also flagged two open items: PR #12 comes from an already-merged branch and may conflict with `main`, and Issue #7's task list was left unchecked.
+- **Accuracy:** ⚠️ Partly correct
+- **How I verified it:** Opened PR #12 on GitHub and confirmed it shows a merge conflict in `research-notes/ai-usage-log.md`. [ ] Still to check: the completed tasks and links in `PROJECT-STATUS.md` against each Issue and PR page.
+- **Notes:** The AI could not finish the whole task. GitHub refused its push (403 error), so it could not push the branch or open the pull request. I committed, pushed, and opened PR #13 myself. It also could not open our GitHub Discussions, so the Discussion #3 and #8 entries in the checklist only use what Issue #10 says about them, with no author names. Good example for reflection B3: the AI was honest about what it could not access instead of guessing.
