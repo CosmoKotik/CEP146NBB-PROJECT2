@@ -1,6 +1,6 @@
 # References
 
-Sources are numbered to match the citations in [`research-notes/research-notes.md`](research-notes/research-notes.md). References use APA 7-style entries with source numbers for cross-reference. Sources were checked December 9, 2026.
+Sources are numbered to match the citations in [`research-notes/research-notes.md`](research-notes/research-notes.md). References use APA 7-style entries with source numbers for cross-reference. Sources were checked December 9–10, 2026.
 
 ## Primary sources
 
@@ -26,7 +26,7 @@ Sources are numbered to match the citations in [`research-notes/research-notes.m
 - **[32]** Innovation, Science and Economic Development Canada. (2026, September 24). *Have your say on advancing AI transparency in Canada* [Public consultation]. https://www.ised-isde.canada.ca/site/ised/en/have-your-say-advancing-ai-transparency-canada
 - **[33]** Prime Minister of Canada. (2026, October 2). *Prime Minister Carney launches new National Council on Artificial Intelligence* [News release]. https://www.pm.gc.ca/en/news/news-releases/2026/10/02/prime-minister-carney-launches-new-national-council-artificial
 - **[34]** Department of Finance Canada. (2026, November 5). A safe and sovereign Canada. In *Budget 2026: Masters of our destiny*. https://budget.canada.ca/2026/report-rapport/chap5-en.html
-- **[35]** Standing Committee on Canadian Heritage. (n.d.). *Bill C-34, Safe Social Media Act* [Committee study]. House of Commons of Canada. Retrieved December 9, 2026, from https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976
+- **[35]** Standing Committee on Canadian Heritage. (n.d.). *Bill C-34, Safe Social Media Act* [Committee study]. House of Commons of Canada. Retrieved December 10, 2026, from https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976
 
 ## News and commentary
 
@@ -38,7 +38,7 @@ Sources are numbered to match the citations in [`research-notes/research-notes.m
 - **[13]** Geist, M. (2026, June 4). *AI for All, details to follow: Government releases a big-spending AI strategy that is still short on the specifics that matter*. https://www.michaelgeist.ca/2026/06/ai-for-all-details-to-follow-government-releases-a-big-spending-ai-strategy-that-is-still-short-on-the-specifics-that-matter/
 - **[14]** Wilson, J. (2026, June 9). Human rights, labour advocates raise concerns about “AI for All” strategy. *Canadian HR Reporter*. https://www.hrreporter.com/focus-areas/automation-ai/human-rights-labour-advocates-raise-concerns-about-ai-for-all-strategy/394544
 - **[15]** Docto, I. (2026, June 5). “No one asked for this”: Canadians aren’t happy about Carney’s new AI plan. *Daily Hive*. https://dailyhive.com/canada/carney-ai-plan-reactions-canada
-- **[16]** Martin, C., & Kelly, M. J. (2026, August 6). A rule-of-law model for governing AI risks: The global significance of Canada’s new AI strategy. *Just Security*. Just Security. https://www.justsecurity.org/148471/canada-rule-law-ai-strategy/
+- **[16]** Martin, C., & Kelly, M. J. (2026, August 6). A rule-of-law model for governing AI risks: The global significance of Canada’s new AI strategy. *Just Security*. https://www.justsecurity.org/148471/canada-rule-law-ai-strategy/
 - **[21]** Geist, M. (2026, November 5). *Has the government read its own bill? What three days of House debate revealed about Bill C-34 before the committee hearings begin*. https://www.michaelgeist.ca/2026/11/has-the-government-read-its-own-bill-what-three-days-of-house-debate-revealed-about-bill-c-34-before-the-committee-hearings-begin/
 - **[22]** Karadeglija, A. (2026, May 4). Solomon says new federal AI strategy will analyze impact on jobs. *Global News*. https://globalnews.ca/news/11829259/new-federal-ai-strategy-will-analyze-impact-on-jobs-solomon/
 - **[24]** Various Contributors. (2026, June 5). Canada finally has a national AI strategy. Experts hate it. *The Walrus*. https://thewalrus.ca/canada-ai-plan/
