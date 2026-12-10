@@ -4,7 +4,7 @@ A single checklist of what our team has finished and what is still left to do, o
 [project requirements and rubric](https://github.com/seneca-cep146/cep146/blob/main/project/project-ai-2026.md).
 
 **Topic:** Canada's National AI Strategy, "AI for All" (launched June 4, 2026) — see [`research-notes/research-notes.md`](research-notes/research-notes.md)
-**Last updated:** December 7, 2026
+**Last updated:** December 10, 2026
 
 ---
 
@@ -29,7 +29,7 @@ A single checklist of what our team has finished and what is still left to do, o
 
 | Rubric category (2% each) | Status |
 |---|---|
-| A. Content & Presentation | 🟡 Research done — script, slides, and video not started |
+| A. Content & Presentation | 🟡 Research reviewed — script, slides, and video pending |
 | B. GitHub Usage & Collaboration | 🟡 Issues, branches, and PRs in use — README and Discussions activity still needed |
 | C. AI Evaluation Setup | 🔴 Not started (`ai-model-1.md` and `ai-model-2.md` are empty) |
 | D. AI Grading Reflection (A1–A5) | 🔴 Not started (template only) |
@@ -83,16 +83,18 @@ A single checklist of what our team has finished and what is still left to do, o
 
 ### 2. Research Review — label: `research`
 
-- [ ] **Review, expand, and proofread `research-notes/research-notes.md`**
-  👤 Unassigned
-- [ ] **Resolve the open questions in Section 9 of `research-notes.md`:**
-  - [ ] Total spending: the official pages do not give "more than $2.3 billion" — confirm or label it as "reported." 👤 Unassigned
-  - [ ] Check how the six pillars map to the three priorities. 👤 Unassigned
-  - [ ] Consultation numbers: use ISED's "over 11,300 participants." 👤 Unassigned
-  - [ ] Consultation summary date: February 2 vs. February 5, 2026. 👤 Unassigned
-  - [ ] Angus Reid poll (68%): check the original release before using it. 👤 Unassigned
-  - [ ] *The Walrus* article: read it for more critical views (optional). 👤 Unassigned
-- [ ] **Add any new sources to `SOURCES.md` as they are used** 👤 Unassigned
+Completed December 10, 2026 — Issue [#15](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/15)
+
+- [x] **Review, expand, and proofread `research-notes/research-notes.md`**
+  👤 Adrian (@CosmoKotik)
+- [x] **Resolve the original questions and document the findings in Section 9 of `research-notes.md`**
+  - [x] Attribute the reported spending figure and identify previously announced financing. 👤 Adrian (@CosmoKotik)
+  - [x] Check the six pillars against the three guiding principles in the launch release. 👤 Adrian (@CosmoKotik)
+  - [x] Verify ISED’s count of over 11,300 consultation participants. 👤 Adrian (@CosmoKotik)
+  - [x] Verify the consultation release and web page modification dates. 👤 Adrian (@CosmoKotik)
+  - [x] Check the 68% figure and question wording in the original Angus Reid Institute release. 👤 Adrian (@CosmoKotik)
+  - [x] Review and cite the expert commentary in *The Walrus*. 👤 Adrian (@CosmoKotik)
+- [x] **Add any new sources to `SOURCES.md` as they are used** 👤 Adrian (@CosmoKotik)
 
 ### 3. AI Usage Records — labels: `research`, `reflection`
 
