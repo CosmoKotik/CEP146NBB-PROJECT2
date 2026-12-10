@@ -48,7 +48,14 @@ Add new entries to the bottom of your section only — this helps prevent merge 
 - **How I verified it:** Checked that every remaining sentence in the notes has a numbered citation that appears in `SOURCES.md`.
 - **Notes:** Even when told to use only sourced facts, the AI added small unsourced details in its first draft.
 
+#### Entry #4 — Adrian, December 10, 2026
 
+- **AI tool:** OpenAI Codex, using web search, Git, and the GitHub CLI.
+- **What I asked:** “Review the repository and the research files. Create and work in a separate repository. Review PROJECT-STATUS.md and start working on task 2. Research Review. Make sure everything in the research is accurate, and contains real information. Complete every step from task 2, assign me to the task, and update the progress as you move.  Do not touch ai-usage-log.md. Commit and push often, at the end create a PR review. Start immediately.”
+- **What the AI answered:** Codex fact-checked and proofread the research notes, resolved all six open questions, and updated `SOURCES.md` and `PROJECT-STATUS.md`. It assigned me [Issue #15](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/15), pushed four commits to a separate fork, and opened [draft PR #16](https://github.com/Taeichang/CEP146NBB-PROJECT2/pull/16). It posted its verification as a review comment and requested Summer’s review.
+- **Accuracy:** ✅ The key corrections were supported by the cited sources. Summer’s review is pending.
+- **How I verified it:** Codex checked all 35 citations against `SOURCES.md`. It confirmed the consultation summary was online by February 2 using the [House committee transcript](https://www.ourcommons.ca/documentviewer/en/45-1/SRSR/meeting-22/evidence) and checked the 68% data centre opposition figure against the [original Angus Reid Institute survey](https://angusreid.org/ai-regulation-canada/).
+- **Notes:** Good example for reflection B2. Codex found that [Budget 2026](https://budget.canada.ca/2026/report-rapport/chap5-en.html) describes $2.7 billion in initial cash-basis investment, while [The Globe and Mail’s launch coverage](https://cfa.ca/ottawas-ai-strategy-includes-more-than-2-3-billion-for-training-adoption-and-startups/) reported more than $2.3 billion in new spending. The revised notes label and attribute each figure.
 
 ---
 
