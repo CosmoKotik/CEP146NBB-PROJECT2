@@ -108,8 +108,10 @@ These records are the examples we will use in `reflection.md` (B2 and B3).
 
 Completed December 10, 2026 — Issue [#17](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/17)
 
+Summer (@Taeichang) owns both scripts and will read the full voiceover. Adrian (@CosmoKotik) prepared the drafts.
+
 - [x] **Write medium- and fast-paced video scripts** — [medium](presentation-materials/voiceover-script-medium.md) and [fast](presentation-materials/voiceover-script-fast.md). 👤 Adrian (@CosmoKotik)
-- [x] **Check that both scripts fit 2:30–3:00** — approximately 2:41 at 145 words per minute and 2:44 at 175 words per minute, including time for the handoff and closing question. 👤 Adrian (@CosmoKotik)
+- [x] **Check that both scripts fit 2:30–3:00** — approximately 2:41 at 145 words per minute and 2:44 at 175 words per minute, including an eight-second hold on the closing question. 👤 Adrian (@CosmoKotik)
 - [x] **Write one discussion question** — both scripts end with the same question about AI in hiring. 👤 Adrian (@CosmoKotik)
 - [x] **Post the draft question for feedback** — Discussion [#18](https://github.com/Taeichang/CEP146NBB-PROJECT2/discussions/18). 👤 Adrian (@CosmoKotik)
 
