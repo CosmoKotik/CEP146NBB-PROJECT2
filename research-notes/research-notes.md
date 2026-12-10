@@ -4,22 +4,22 @@
 
 **Event:** Canada's National Artificial Intelligence Strategy, "AI for All" [1]
 **Date of main event:** June 4, 2026, launched by Prime Minister Mark Carney in Toronto [1]
-**6–12 month window check:** ✅ June 4, 2026 to December 4, 2026 (the research date) is exactly 6 months, so the event falls at the start of the required window. It stays inside the window until June 4, 2027.
+**Course recency check:** The June 4 launch was six months and five days before the December 9 review, within the project’s 6–12 month window.
 **Original research:** Adrian (@CosmoKotik) · **Fact-check updated:** December 9, 2026
 
 ---
 
 ## 1. Summary
 
-On June 4, 2026, Prime Minister Mark Carney launched "AI for All," Canada's new national AI strategy [1]. It sets targets to raise business AI adoption from about 12% to 60% by 2034 and to create up to 250,000 jobs through AI adoption by 2031 [3]. It also funds AI training, compute infrastructure and Canadian AI companies [3]. Tech industry leaders welcomed parts of it but want more details [12]. Critics, including Michael Geist and several labour and human rights groups, say it spends a lot but leaves out clear, enforceable AI rules [13][14].
+Prime Minister Mark Carney launched Canada’s national AI strategy on June 4, 2026, in Toronto [1]. It targets 60% business AI adoption by 2034 and up to 250,000 new jobs through AI adoption by 2031 [2][3]. The strategy pairs training and support for businesses with investment in Canadian computing capacity and proposed privacy and online safety laws [1][3][10]. Industry representatives welcomed parts of the plan and asked for more detail on funding and implementation [12]. Labour and human rights advocates warned about worker protections and discrimination [14].
 
 ## 2. Background
 
 - **Canada's earlier AI strategy.** Canada launched the Pan-Canadian Artificial Intelligence Strategy in 2017 with $125 million from Budget 2017 [7]. Phase II added $443.8 million through Budget 2021 and $174 million through the 2024 Fall Economic Statement [7]. CIFAR led the talent programs [7]. Canada's three National AI Institutes are Amii (Edmonton), Mila (Montréal) and the Vector Institute (Toronto) [1][7].
-- **A failed AI law.** Bill C-27, which contained the proposed *Artificial Intelligence and Data Act* (AIDA), died when Parliament was prorogued on January 6, 2025 [9]. That left Canada with no broad federal AI law [9].
-- **A new AI minister.** After the April 2025 federal election [10], Evan Solomon was sworn in on May 13, 2025 as Canada's first Minister of Artificial Intelligence and Digital Innovation [8]. He is a former journalist and was a first-time MP [8].
+- **A failed AI law.** Bill C-27, which contained the proposed *Artificial Intelligence and Data Act* (AIDA), died on the order paper when Parliament was prorogued on January 6, 2025 [9][30].
+- **A new AI minister.** After the April 2025 federal election, Evan Solomon was sworn in on May 13, 2025 as Canada's first Minister of Artificial Intelligence and Digital Innovation [8]. He is a former journalist and was a first-time MP [8].
 - **Consultation.** On September 26, 2025, the government launched a 28-member AI Strategy Task Force and a 30-day national consultation (October 1–31, 2025) [5]. ISED counted over 11,300 participants and over 64,600 answers to 26 questions [6]. Participants expressed optimism about AI’s economic potential and raised concerns about bias, privacy, job displacement, and data centres’ energy and water use [6].
-- **Why now.** The government says Canada is among the slowest G7 countries to adopt AI at scale, which it calls a risk to public trust, talent and sovereignty [1].
+- **Why now.** The government says Canada is among the slowest countries to adopt AI at scale and argues that the gap threatens public trust, talent retention and control over critical infrastructure [1].
 
 ## 3. Timeline
 
@@ -27,28 +27,32 @@ On June 4, 2026, Prime Minister Mark Carney launched "AI for All," Canada's new 
 |------|-------|--------|
 | 2017 | Pan-Canadian AI Strategy launched with $125 million (Budget 2017) | [7] |
 | 2021 | Phase II of the Pan-Canadian AI Strategy funded with $443.8 million (Budget 2021) | [7] |
-| Jan 6, 2025 | Parliament prorogued; Bill C-27, including AIDA, dies | [9] |
+| Jan 6, 2025 | Parliament is prorogued and Bill C-27, including AIDA, dies on the order paper | [9][30] |
 | May 13, 2025 | Evan Solomon sworn in as Canada's first AI minister | [8] |
 | Sept 26, 2025 | AI Strategy Task Force (28 members) and public consultation announced | [5] |
 | Oct 1–31, 2025 | 30-day national consultation ("sprint") | [5][6] |
-| Dec 2025 | *Protecting Victims Act* introduced (targets non-consensual sexual deepfakes) | [1] |
+| Dec 9, 2025 | Bill C-16, the *Protecting Victims Act*, is introduced. It includes provisions on non-consensual sexual deepfakes | [1][29] |
 | Feb 2, 2026 | Minister Solomon tells a House committee that ISED has posted the consultation summary online | [6][25] |
 | Feb 2026 | Sovereign Technology Alliance launched with Germany | [3] |
-| Apr 2026 | Spring Economic Update previews the strategy's six pillars | [10] |
-| May 4, 2026 | Solomon says the delayed strategy is "coming soon" and will address jobs | [22] |
+| Apr 2026 | The Spring Economic Update previews the strategy’s six pillars | [28] |
+| May 4, 2026 | Solomon says the forthcoming strategy will examine AI’s effects on jobs | [22] |
 | **June 4, 2026** | **PM Carney launches "AI for All" in Toronto** | [1] |
 | June 5, 2026 | Minister Solomon highlights the strategy in Montréal | [4] |
 | June 10, 2026 | Bill C-34, the *Safe Social Media Act* (covers social media and AI chatbots), introduced | [18][19] |
-| June 15, 2026 | Bill C-36, the *Protecting Privacy and Consumer Data Act*, introduced and called a "cornerstone" of the strategy | [17][20] |
-| Oct 29, 2026 | Bill C-34 passes second reading and goes to the Canadian Heritage committee | [19] |
-| Nov 17–26, 2026 | Committee meetings on Bill C-34 | [19] |
-| Nov 30, 2026 | Bill C-36 still being debated at second reading | [20] |
+| June 15, 2026 | Bill C-36, the *Protecting Privacy and Consumer Data Act*, is introduced | [17][20] |
+| June 18, 2026 | The *Protecting Victims Act* receives royal assent | [29] |
+| July 23–Sept 23, 2026 | ISED consults the public on possible AI transparency measures | [32] |
+| Oct 2, 2026 | Carney launches the National Council on Artificial Intelligence | [33] |
+| Oct 29, 2026 | Bill C-34 passes second reading and is referred to the Standing Committee on Canadian Heritage | [19] |
+| Nov 5, 2026 | Budget 2026 describes $2.7 billion in initial cash-basis investment supporting the strategy | [34] |
+| Nov 30, 2026 | The House debates Bill C-36 at second reading | [20] |
+| Dec 8, 2026 | The Canadian Heritage committee continues its study of Bill C-34 | [35] |
 
 ## 4. Key Facts and Figures
 
 ### Six pillars and three guiding principles
 
-The full strategy has six pillars [3][4]. The Prime Minister’s launch release describes the strategy under three guiding principles [1]. The table shows where the release discusses each pillar’s main activities.
+The full strategy has six pillars [3][4]. The Prime Minister’s launch release describes the strategy under three guiding principles [1]. The table shows where the launch release discusses each pillar’s main activities. The grouping is a reading of the release and the strategy together. The government does not publish a one-to-one mapping in those documents.
 
 | Pillar in the strategy [3] | Closest heading in the launch release [1] |
 |---|---|
@@ -70,26 +74,26 @@ The full strategy has six pillars [3][4]. The Prime Minister’s launch release 
 
 | Amount (CAD) | Measure | Source |
 |---|---|---|
-| $700 million | Expand the Compute Access Fund for affordable sovereign compute | [3, p. 42] |
+| $700 million | Expand the Compute Access Fund for affordable sovereign compute | [3, p. 41] |
 | $500 million | Establish the Canadian Tech Growth Fund to help Canadian AI companies grow | [3, p. 40] |
 | $500 million | Expand the Regional Artificial Intelligence Initiative | [3, p. 27] |
 | $200 million | Launch the first AI Mission, focused on health outcomes | [3, p. 11] |
-| $130 million | Support commercialization at the three National AI Institutes | [3, p. 42] |
+| $130 million | Support commercialization at the three National AI Institutes | [3, p. 41] |
 | $100 million | Launch a Health Sector Data Space with the Canadian Institute for Health Information | [3, p. 35] |
 | $50 million | Expand the Canadian AI Safety Institute’s capabilities | [3, p. 16] |
 | $50 million | Establish the Creative Technology Program for Canadian creators | [3, p. 24] |
 | $30 million | Fund free youth digital skills training through CanCode | [3, p. 19] |
 
-*The Globe and Mail* reported **more than $2.3 billion in new spending** at launch [11]. The launch release and strategy give individual amounts and provide no consolidated new-spending figure [1][3]. For example, the strategy also draws on BDC’s $500 million LIFT financing initiative for small and medium-sized businesses, which BDC launched on April 24, 2026, before the strategy’s June launch [3, p. 27][27].
+**Official funding figure.** In November, Budget 2026 described **$2.7 billion in initial investment on a cash basis** to support the strategy [34]. At the June launch, *The Globe and Mail* reported **more than $2.3 billion in new spending** [11]. The sources describe the amounts differently and provide no reconciliation [1][3][11][34]. The strategy also draws on BDC’s $500 million LIFT financing initiative for small and medium-sized businesses, which BDC launched on April 24, 2026 [3, p. 27][27].
 
 ### Other key commitments
-- **National AI Literacy Initiative:** free entry-level AI training, reaching 1 million post-secondary students and more than 3,000 educators [1][3].
+- **National AI Literacy Initiative** offers free entry-level training. The strategy aims to reach 1 million entry-level post-secondary students and train more than 3,000 K–12 educators [1][3]. Budget 2026 confirmed the initiative had launched in partnership with Amii [34].
 - **Trusted AI agents** for every post-secondary student [1][3].
 - **A public AI supercomputer** by 2031, plus sovereign compute and cloud infrastructure [1][3].
 - **CIFAR AI Chairs** to grow from 130 to nearly 200 [3].
-- **Regulation approach:** no single, comprehensive AI law. Instead, targeted laws on privacy, online safety, deepfakes and surveillance pricing, plus watermarking of AI content and a voluntary "Canada Trusted AI Certification" program [3][10].
-- **Five priority sectors:** health and life sciences; energy and natural resources; transportation; agriculture; manufacturing and robotics [3][10].
-- **"Build-partner-buy":** build in Canada where possible, partner with allies, or buy from the market [3][10].
+- **Regulatory approach.** The launch strategy focuses on targeted legislation addressing privacy and online safety and proposes a Canada Trusted AI Certification program. It also commits to work on transparency measures such as watermarking AI-generated content [3][10].
+- **Five priority sectors.** health and life sciences; energy and natural resources; transportation; agriculture; manufacturing and robotics [3][10].
+- **Build, partner, buy.** The strategy prioritizes building in Canada, then partnering with trusted allies where useful and buying from the market where needed [3][10].
 
 ## 5. People and Organizations Involved
 
@@ -101,52 +105,49 @@ The full strategy has six pillars [3][4]. The Prime Minister’s launch release 
 | Patty Hajdu | Minister of Jobs and Families; quoted on worker training | [1] |
 | Marc Miller | Minister of Canadian Identity and Culture; introduced Bill C-34 | [18] |
 | Innovation, Science and Economic Development Canada (ISED) | Federal department that publishes the strategy | [2][3] |
-| AI Strategy Task Force | 28 experts who advised on the strategy | [5] |
-| Canadian AI Safety Institute | Receives $50 million for risk research and model evaluations | [3] |
+| AI Strategy Task Force | 28 members advised on the strategy during its development | [2][5] |
+| National Council on Artificial Intelligence | Advises the government on how to implement and develop the strategy | [33] |
+| Canadian AI Safety Institute | The strategy allocates $50 million to expand risk tracking, research and model evaluations | [3] |
 | Amii, Mila, Vector Institute | Canada's three National AI Institutes | [1][7] |
 | CIFAR | Runs the Canada CIFAR AI Chairs talent program | [3][7] |
 | Statistics Canada | Will track AI's social, labour and economic impacts | [3] |
 
 ## 6. Social Impact
 
-- **Students and young workers (us).** Up to 90,000 jobs and placements for young Canadians, free AI training for 1 million post-secondary students, and AI agents for every post-secondary student [1][3].
-- **Workers.** The government promises up to 250,000 jobs from AI adoption [3], and Statistics Canada will measure AI's labour impacts [3]. Labour groups say the plan has no new protections against job loss or AI monitoring at work [14].
-- **Businesses.** Small and medium-sized businesses get help adopting AI, especially in the five priority sectors [1][3].
-- **Privacy and online safety.** The strategy led to two bills: Bill C-36 (privacy, children's data, limits on surveillance pricing, fines up to $25 million or 5% of global revenue) [17], and Bill C-34 (no social media accounts for children under 16 unless a service qualifies for an exemption, and safety duties for AI chatbots) [18].
-- **Equity and human rights.** The Canadian Human Rights Commission warns that AI trained on biased data can repeat discrimination against Indigenous, Black and racialized workers, people with disabilities and women [14].
+- **Students and young workers.** Free training and AI tools could help students gain practical experience. Budget 2026 reported $162 million over five years for Mitacs to support 10,000 co-funded work placements, a step toward the strategy’s target of up to 90,000 youth opportunities by 2031 [1][3][34].
+- **Workers.** The government targets up to 250,000 new jobs through AI adoption and plans to track effects on the labour market through Statistics Canada. Labour advocates want stronger protections against job displacement and workplace surveillance [3][14].
+- **Businesses.** The strategy supports AI adoption by small and medium-sized businesses, including through regional programs and access to financing [1][3][27].
+- **Privacy and online safety.** Bill C-36 would strengthen protections for children’s data and address surveillance pricing. For the most serious offences, the proposed maximum fine is the greater of $25 million and 5% of global revenue [17][20]. Bill C-34 would set safety duties for covered social media and AI chatbot services and restrict social media accounts for children under 16, with a process for services to seek an exemption [18][19].
+- **Equity and human rights.** The Canadian Human Rights Commission and the accessibility and pay equity commissioners warn that AI trained on biased data can reproduce discrimination. They call for safeguards and impact assessments before AI is used in high-risk settings such as employment [14].
 - **Environment and communities.** Consultation respondents raised concerns about electricity and water use at data centres [6]. In a separate Angus Reid Institute online survey of 1,803 Canadian adults conducted May 7–11, 2026, 68% said they would oppose a proposed large AI data centre within a few blocks of where they live [23].
 
 ## 7. Different Viewpoints and Criticism
 
 ### Supportive or hopeful
-- **Government:** Carney says AI should improve life for all Canadians, not just a few, and be governed by Canadian values [1]. Solomon says it will help people use AI safely, help businesses adopt it and keep more value in Canada [1].
-- **Industry (partly positive):** Louis Têtu, CEO of Coveo, said the plan was broader and more candid than he expected, but called the $500 million for scale-up capital too small [12].
-- **International experts:** Law professors Craig Martin and Michael J. Kelly argue Canada's approach is more grounded in the rule of law than the U.S. or Japan, and that other middle powers should consider copying it [16].
+- **Government.** Carney says public policy should spread the benefits of AI and reflect Canadian values. Solomon emphasizes safety, business adoption and retaining economic benefits in Canada [1].
+- **Industry.** Coveo CEO Louis Têtu praised the breadth and candour of the plan and argued that the $500 million fund was too small to close the scale-up financing gap. Laurent Carbonneau of the Council of Canadian Innovators called for concrete implementation details [12].
+- **International law scholars.** Craig Martin and Michael J. Kelly see Canada’s emphasis on the rule of law and international cooperation as a possible model for other middle powers [16].
 
 ### Critical
-- **"Big spending, few specifics."** Michael Geist, writing on his technology law blog, says the strategy does the easy part, spending money, but avoids hard policy choices like clear AI transparency rules. He wrote that "the Canadian government will never outspend the market on AI" [13].
-- **Regulation gap.** The strategy drops a comprehensive AI law in favour of targeted laws and voluntary certification [3][10]. Geist argues this leaves no binding transparency rules, for example on what data AI models were trained on [13].
-- **Labour.** The National Union of Public and General Employees (NUPGE) says the strategy "fails to address many of the serious problems associated with AI," lacks legislative timelines, and offers no stronger employment protections [14].
-- **Human rights.** The Canadian Human Rights Commission calls employment a high-risk use of AI and asks for human rights impact assessments before AI is deployed [14].
-- **Sovereignty doubts.** Geist and NUPGE both point out that the U.S. CLOUD Act could force U.S.-linked companies to hand over data even if it is stored in Canada [13][14].
-- **Independent expert reactions.** In *The Walrus*, Blair Attard-Frost questioned whether voluntary certification would adequately protect people affected by high-risk AI. Maroussia Lévesque welcomed cooperation on research and computing but called for clearer AI accountability and warned about the energy and water demands of large data centres [24].
-- **Industry wants action.** Laurent Carbonneau of the Council of Canadian Innovators said "We need to see action" and was disappointed by the wait for details [12].
-- **Opposition and public.** NDP leader Avi Lewis criticized the government for introducing AI "without any public debate" and called for strong rules to protect workers, youth, privacy, and water and energy supplies [15].
+- **Transparency.** Michael Geist argues that the launch strategy leaves key transparency decisions unresolved, including whether companies should disclose the works they use to train AI models [13].
+- **Labour.** The National Union of Public and General Employees argues that the strategy lacks timelines for promised legislation and stronger employment protections [14].
+- **Independent expert reactions.** In *The Walrus*, Blair Attard-Frost questioned whether voluntary certification would adequately protect people affected by high-risk AI. Maroussia Lévesque welcomed cooperation on research and computing and called for clearer AI accountability and attention to the energy and water demands of large data centres [24].
+- **Sovereignty.** Geist and the National Union of Public and General Employees warn that the U.S. CLOUD Act could compel providers subject to U.S. law to disclose data under their control, even when it is stored in Canada [13][14].
+- **Political reactions.** NDP leader Avi Lewis called for stronger protections for workers, young people, privacy and natural resources. Manitoba Premier Wab Kinew cited environmental risks and limited local benefits in opposing a proposed data centre in Île-des-Chênes [15].
 
 ### The core debate for our presentation
-Is it better to invest heavily and regulate AI piece by piece (Canada's approach) [3][10], or to pass one comprehensive AI law like the EU AI Act [16]?
+How should Canada protect people affected by AI while encouraging adoption? The strategy’s targeted measures and the EU Artificial Intelligence Act’s broader framework offer two approaches to compare [3][10][31].
 
 ## 8. Future Outlook
 
-- **Legislation in progress.** Bill C-34 (online safety, including AI chatbots) is in House of Commons committee [19]. Bill C-36 (privacy) is still at second reading as of November 30, 2026 [20]. Neither has reached the Senate [19][20].
-- **Concerns about Bill C-34.** In House debate, MPs questioned how the under-16 ban and its exemptions would work, how age verification would protect privacy, and its Charter impacts [21].
-- **Milestones:** a public supercomputer and up to 250,000 jobs by 2031; 60% business AI adoption by 2034 [3].
-- **A "dynamic" strategy.** The government says it will review and update the strategy as AI changes [3]. Geist calls this release "AI Strategy 1.0" [13].
-- **Tracking results.** Statistics Canada's AI and Technology Measurement Program and the AI Safety Institute will monitor impacts and incidents [3].
+- **Legislation as of December 9, 2026.** Bill C-34 was before the House Standing Committee on Canadian Heritage, which met on December 8. Bill C-36 was at House second reading, with debate recorded on November 30 [19][20][35].
+- **Bill C-34 implementation.** House debate raised questions about exemptions to the under-16 account restriction, privacy risks from age verification, and the implications for Charter rights [21].
+- **Transparency.** The public consultation that ended September 23 covered disclosure of AI-generated content, information about how systems work, and the reporting of serious AI incidents. ISED says it will publish a summary of the input [32].
+- **Milestones to watch.** The government aims to deliver a public supercomputer and support up to 250,000 new jobs by 2031, and reach 60% business adoption by 2034 [1][3]. The strategy assigns Statistics Canada a role in measuring social, labour and economic impacts and expands the AI Safety Institute’s ability to track emerging risks and evaluate models [3].
 
 ## 9. Fact-check decisions
 
-1. **Spending.** Use “more than $2.3 billion in new spending, as reported by *The Globe and Mail*.” The federal launch materials give program-level figures. The previously launched BDC LIFT financing program illustrates why adding the strategy’s listed amounts would mix different kinds of funding [1][3][11][27].
+1. **Spending.** Cite Budget 2026 for the government’s initial $2.7 billion cash-basis investment figure. Attribute the June figure of more than $2.3 billion in new spending to *The Globe and Mail*. The strategy includes different types of commitments, including BDC’s previously launched LIFT financing [3][11][27][34].
 2. **Pillars and guiding principles.** The strategy sets out six pillars, and the launch release organizes its commitments under three guiding principles. The table in Section 4 is a cross-reference based on where the release discusses each activity. Both documents present their own structure [1][3][4].
 3. **Consultation participation.** Use ISED’s count of over 11,300 participants and over 64,600 answers to individual questions. The launch release uses the rounded phrase “over 11,000 submissions” [1][6].
 4. **Consultation summary date.** Solomon confirmed at the February 2, 2026 House committee meeting that the summary was available online. February 5 is the modification date on ISED’s web page [6][25].
