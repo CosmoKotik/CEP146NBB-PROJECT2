@@ -87,13 +87,13 @@ In progress — Issue [#15](https://github.com/Taeichang/CEP146NBB-PROJECT2/issu
 
 - [ ] **Review, expand, and proofread `research-notes/research-notes.md`**
   👤 Adrian (@CosmoKotik)
-- [ ] **Resolve the open questions in Section 9 of `research-notes.md`:**
-  - [ ] Total spending: the official pages do not give "more than $2.3 billion" — confirm or label it as "reported." 👤 Adrian (@CosmoKotik)
-  - [ ] Check how the six pillars map to the three priorities. 👤 Adrian (@CosmoKotik)
-  - [ ] Consultation numbers: use ISED's "over 11,300 participants." 👤 Adrian (@CosmoKotik)
-  - [ ] Consultation summary date: February 2 vs. February 5, 2026. 👤 Adrian (@CosmoKotik)
-  - [ ] Angus Reid poll (68%): check the original release before using it. 👤 Adrian (@CosmoKotik)
-  - [ ] *The Walrus* article: read it for more critical views (optional). 👤 Adrian (@CosmoKotik)
+- [ ] **Resolve the original questions and document the findings in Section 9 of `research-notes.md`**
+  - [x] Attribute the reported spending figure and identify previously announced financing. 👤 Adrian (@CosmoKotik)
+  - [x] Check the six pillars against the three guiding principles in the launch release. 👤 Adrian (@CosmoKotik)
+  - [x] Verify ISED’s count of over 11,300 consultation participants. 👤 Adrian (@CosmoKotik)
+  - [x] Verify the consultation release and web page modification dates. 👤 Adrian (@CosmoKotik)
+  - [x] Check the 68% figure and question wording in the original Angus Reid Institute release. 👤 Adrian (@CosmoKotik)
+  - [x] Review and cite the expert commentary in *The Walrus*. 👤 Adrian (@CosmoKotik)
 - [ ] **Add any new sources to `SOURCES.md` as they are used** 👤 Adrian (@CosmoKotik)
 
 ### 3. AI Usage Records — labels: `research`, `reflection`
