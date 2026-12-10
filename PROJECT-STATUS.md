@@ -106,10 +106,12 @@ These records are the examples we will use in `reflection.md` (B2 and B3).
 
 ### 4. Script and Discussion Question — label: `script`
 
-- [ ] **Write the video script or outline** in `/presentation-materials/` 👤 Unassigned
-- [ ] **Time the script to fit 2:30–3:00 when spoken** 👤 Unassigned
-- [ ] **Write one thought-provoking discussion question** (`research-notes.md` Section 7 suggests a core debate: invest and regulate piece by piece, or pass one comprehensive AI law like the EU AI Act) 👤 Unassigned
-- [ ] **Post the draft discussion question in Discussions for feedback** 👤 Unassigned
+In progress — Issue [#17](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/17)
+
+- [ ] **Write medium- and fast-paced video scripts** in `/presentation-materials/` 👤 Adrian (@CosmoKotik)
+- [ ] **Time both scripts to fit 2:30–3:00 at their intended speaking paces** 👤 Adrian (@CosmoKotik)
+- [ ] **Write one thought-provoking discussion question** (`research-notes.md` Section 7 suggests a core debate: invest and regulate piece by piece, or pass one comprehensive AI law like the EU AI Act) 👤 Adrian (@CosmoKotik)
+- [ ] **Post the draft discussion question in Discussions for feedback** 👤 Adrian (@CosmoKotik)
 
 ### 5. Slides, Visuals, and Demos — label: `slides`
 
