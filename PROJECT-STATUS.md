@@ -4,7 +4,7 @@ A single checklist of what our team has finished and what is still left to do, o
 [project requirements and rubric](https://github.com/seneca-cep146/cep146/blob/main/project/project-ai-2026.md).
 
 **Topic:** Canada's National AI Strategy, "AI for All" (launched June 4, 2026) — see [`research-notes/research-notes.md`](research-notes/research-notes.md)
-**Last updated:** December 7, 2026
+**Last updated:** December 9, 2026
 
 ---
 
@@ -83,16 +83,18 @@ A single checklist of what our team has finished and what is still left to do, o
 
 ### 2. Research Review — label: `research`
 
+In progress — Issue [#15](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/15)
+
 - [ ] **Review, expand, and proofread `research-notes/research-notes.md`**
-  👤 Unassigned
+  👤 Adrian (@CosmoKotik)
 - [ ] **Resolve the open questions in Section 9 of `research-notes.md`:**
-  - [ ] Total spending: the official pages do not give "more than $2.3 billion" — confirm or label it as "reported." 👤 Unassigned
-  - [ ] Check how the six pillars map to the three priorities. 👤 Unassigned
-  - [ ] Consultation numbers: use ISED's "over 11,300 participants." 👤 Unassigned
-  - [ ] Consultation summary date: February 2 vs. February 5, 2026. 👤 Unassigned
-  - [ ] Angus Reid poll (68%): check the original release before using it. 👤 Unassigned
-  - [ ] *The Walrus* article: read it for more critical views (optional). 👤 Unassigned
-- [ ] **Add any new sources to `SOURCES.md` as they are used** 👤 Unassigned
+  - [ ] Total spending: the official pages do not give "more than $2.3 billion" — confirm or label it as "reported." 👤 Adrian (@CosmoKotik)
+  - [ ] Check how the six pillars map to the three priorities. 👤 Adrian (@CosmoKotik)
+  - [ ] Consultation numbers: use ISED's "over 11,300 participants." 👤 Adrian (@CosmoKotik)
+  - [ ] Consultation summary date: February 2 vs. February 5, 2026. 👤 Adrian (@CosmoKotik)
+  - [ ] Angus Reid poll (68%): check the original release before using it. 👤 Adrian (@CosmoKotik)
+  - [ ] *The Walrus* article: read it for more critical views (optional). 👤 Adrian (@CosmoKotik)
+- [ ] **Add any new sources to `SOURCES.md` as they are used** 👤 Adrian (@CosmoKotik)
 
 ### 3. AI Usage Records — labels: `research`, `reflection`
 
