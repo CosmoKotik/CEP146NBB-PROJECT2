@@ -29,8 +29,8 @@ A single checklist of what our team has finished and what is still left to do, o
 
 | Rubric category (2% each) | Status |
 |---|---|
-| A. Content & Presentation | 🟡 Research reviewed — script, slides, and video pending |
-| B. GitHub Usage & Collaboration | 🟡 Issues, branches, and PRs in use — README and Discussions activity still needed |
+| A. Content & Presentation | 🟡 Research reviewed and scripts drafted — slides and video pending |
+| B. GitHub Usage & Collaboration | 🟡 Issues, branches, PRs, and Discussions in use — README and peer response pending |
 | C. AI Evaluation Setup | 🔴 Not started (`ai-model-1.md` and `ai-model-2.md` are empty) |
 | D. AI Grading Reflection (A1–A5) | 🔴 Not started (template only) |
 | E. AI Research Reflection (B1–B4) | 🔴 Not started (template only) — Adrian's AI usage log has 3 entries to use as examples |
@@ -106,12 +106,12 @@ These records are the examples we will use in `reflection.md` (B2 and B3).
 
 ### 4. Script and Discussion Question — label: `script`
 
-In progress — Issue [#17](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/17)
+Completed December 10, 2026 — Issue [#17](https://github.com/Taeichang/CEP146NBB-PROJECT2/issues/17)
 
-- [ ] **Write medium- and fast-paced video scripts** in `/presentation-materials/` 👤 Adrian (@CosmoKotik)
-- [ ] **Time both scripts to fit 2:30–3:00 at their intended speaking paces** 👤 Adrian (@CosmoKotik)
-- [ ] **Write one thought-provoking discussion question** (`research-notes.md` Section 7 suggests a core debate: invest and regulate piece by piece, or pass one comprehensive AI law like the EU AI Act) 👤 Adrian (@CosmoKotik)
-- [ ] **Post the draft discussion question in Discussions for feedback** 👤 Adrian (@CosmoKotik)
+- [x] **Write medium- and fast-paced video scripts** — [medium](presentation-materials/voiceover-script-medium.md) and [fast](presentation-materials/voiceover-script-fast.md). 👤 Adrian (@CosmoKotik)
+- [x] **Check that both scripts fit 2:30–3:00** — approximately 2:41 at 145 words per minute and 2:44 at 175 words per minute, including time for the handoff and closing question. 👤 Adrian (@CosmoKotik)
+- [x] **Write one discussion question** — both scripts end with the same question about AI in hiring. 👤 Adrian (@CosmoKotik)
+- [x] **Post the draft question for feedback** — Discussion [#18](https://github.com/Taeichang/CEP146NBB-PROJECT2/discussions/18). 👤 Adrian (@CosmoKotik)
 
 ### 5. Slides, Visuals, and Demos — label: `slides`
 

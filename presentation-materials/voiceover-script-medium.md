@@ -1,6 +1,6 @@
 # AI for All — medium-paced voiceover
 
-**Estimated runtime is 2:41** at 145 words per minute (369 spoken words plus eight seconds for the handoff and closing question hold).
+**Estimated runtime is 2:41** at 145 words per minute (370 spoken words plus eight seconds for the handoff and closing question hold).
 
 Adrian and Summer each appear and narrate their named section. Read the paragraphs aloud and leave the closing question on screen for a short hold. Citation numbers follow the [research notes](../research-notes/research-notes.md) and [source list](../SOURCES.md).
 
@@ -16,7 +16,7 @@ Training could give students practical experience before they enter the workforc
 
 ## Summer
 
-Labour advocates want stronger protections against job displacement and workplace surveillance. Canada’s human rights commissioners also warn that AI can reproduce discrimination when it learns from biased data. In hiring, that could mean carrying past unfair decisions into the next round of applications. The commissioners call for human rights assessments before AI is used in high-risk settings such as employment. [14]
+Labour advocates want stronger protections against job displacement and workplace surveillance. Canada’s human rights commissioners also warn that AI can reproduce discrimination when it learns from biased data. In hiring, that could mean carrying past unfair decisions into the next round of applications. The commissioners call for human rights impact assessments before AI is used in high-risk settings such as employment. [14]
 
 The strategy approaches regulation issue by issue. In June, Ottawa introduced a bill that would strengthen privacy protections for children’s data and a separate bill that would set safety duties for covered social media platforms and AI chatbots. Those proposals illustrate how Canada is tackling specific harms. The European Union’s AI Act offers a broader framework for regulating AI. [3][17][18][31]
 
